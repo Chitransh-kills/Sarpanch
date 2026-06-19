@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "SARPANCH",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Sarpanch_Betul",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "betulpanchayat.aternos.me",
+    "port": 56890,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "Me hu Betul Panchayat ka Sarpanch, toh thoda tamiz me",
+        "Lelo Yaar, Aree Wo nhi !!",
+        "Chaal Chaah Pivaage"
       ]
     },
     "chat-log": true,
